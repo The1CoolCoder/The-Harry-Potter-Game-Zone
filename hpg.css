@@ -1,0 +1,68 @@
+body {
+    background-image: url("images/Assets.png");
+    background-size: cover;
+    background-attachment: fixed;   
+
+}
+
+#g1 {
+    position: fixed;
+    top: 510px;
+    left: 220px;
+}
+
+#g2 {
+    position: fixed;
+    top: 510px;
+    left: 720px;
+
+}
+
+#g3 {
+    position: fixed;
+    top: 510px;
+    left: 1180px;
+}
+
+#g4 {
+    position: fixed;
+    top: 510px;
+    left: 1680px;
+}
+
+#g5 {
+    position: fixed;
+    top: 1030px;
+    left: 220px;
+}
+
+#g6 {
+    position: fixed;
+    top: 1030px;
+    left: 720px;
+}
+
+#g7 {
+    position: fixed;
+    top: 1030px;
+    left: 1180px;
+}
+#g8 {
+    position: fixed;
+    top: 1030px;
+    left: 1680px;
+}
+
+#g1 button,
+#g2 button,
+#g3 button,
+#g4 button,
+#g5 button,
+#g6 button,
+#g7 button,
+#g8 button {
+    background-color: rgb(196, 167, 0);
+    color: rgb(255, 255, 255);
+    border: none;
+    font-family: cursive;
+}

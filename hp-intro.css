@@ -1,0 +1,29 @@
+body {
+    background-image: url("images/hp.gif");
+    background-size: cover;
+    background-attachment: fixed;   
+    background-repeat: no-repeat;
+}
+
+#hedwig {
+    position: fixed;
+    top: 550px;
+    left: 700px;
+}
+
+ button {
+    position: absolute;
+    top: 55%;
+    left: 55%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(166, 0, 0);
+    color: gold;
+    cursor: pointer;
+    font-family: cursive;
+ }
+
+
+button:hover    
+{
+    background-color: rgb(79, 0, 0);
+}
